@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <meta http-equiv="origin-trial" content="Serial API Permission">
+    <title>Burrito IoT - Sistema de Monitoreo</title>
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/materialize/0.100.2/css/materialize.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/2.9.4/Chart.min.css">
+    <link rel="stylesheet" href="Datos.css">
+</head>
+<body>
+    <header>
+        <nav class="cyan darken-2">
+            <div class="nav-wrapper">
+                <div class="container">
+                    <a href="Main.html" class="brand-logo left">Burrito IoT</a>
+                    <a href="#" data-activates="mobile-menu" class="button-collapse"><i class="material-icons">menu</i></a>
+                    <ul class="right hide-on-med-and-down">
+                        <li><a href="#signal-monitor">Monitor SOS</a></li>
+                        <li><a href="#patterns">Patrones</a></li>
+                        <li><a href="Main.html">Volver al Inicio</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <div class="container">
+            <div class="row">
+                <div class="col s12 center-align">
+                    <button id="connectButton" class="btn waves-effect waves-light cyan">
+                        <i class="material-icons left">usb</i>
+                        Conectar Arduino
+                    </button>
+                    <p id="connectionInfo" class="cyan-text"></p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Monitor de Señal SOS -->
+        <section id="signal-monitor" class="section">
+            <div class="container">
+                <h4 class="center cyan-text">Monitor de Señal SOS</h4>
+                <div class="row">
+                    <!-- Estado del LED -->
+                    <div class="col s12 m6">
+                        <div class="card dashboard-card">
+                            <div class="card-content center">
+                                <span class="card-title">Estado del LED</span>
+                                <div class="led-indicator" id="led-status">
+                                    <i class="material-icons large" id="led-icon">lightbulb</i>
+                                </div>
+                                <p class="sensor-value" id="led-text">Apagado</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Patrón Actual -->
+                    <div class="col s12 m6">
+                        <div class="card dashboard-card">
+                            <div class="card-content center">
+                                <span class="card-title">Patrón SOS</span>
+                                <div class="sos-pattern" id="sos-pattern">
+                                    <span class="dot" data-index="0"></span>
+                                    <span class="dot" data-index="1"></span>
+                                    <span class="dot" data-index="2"></span>
+                                    <span class="dash" data-index="3"></span>
+                                    <span class="dash" data-index="4"></span>
+                                    <span class="dash" data-index="5"></span>
+                                    <span class="dot" data-index="6"></span>
+                                    <span class="dot" data-index="7"></span>
+                                    <span class="dot" data-index="8"></span>
+                                </div>
+                                <p class="pattern-text">S O S</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Gráfico de Tiempo Real -->
+                <div class="row">
+                    <div class="col s12">
+                        <div class="card">
+                            <div class="card-content">
+                                <span class="card-title">Señal en Tiempo Real</span>
+                                <canvas id="signalChart"></canvas>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Estadísticas -->
+                <div class="row">
+                    <div class="col s12">
+                        <div class="card-panel cyan white-text">
+                            <div class="row center-align">
+                                <div class="col s4">
+                                    <h5 id="signal-count">0</h5>
+                                    <p>Señales Enviadas</p>
+                                </div>
+                                <div class="col s4">
+                                    <h5 id="cycle-time">0s</h5>
+                                    <p>Tiempo de Ciclo</p>
+                                </div>
+                                <div class="col s4">
+                                    <h5 id="signal-status">Normal</h5>
+                                    <p>Estado</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="page-footer cyan darken-2">
+        <div class="container center-align">
+            <p>Estado de conexión: <span id="connection-status">Desconectado</span></p>
+        </div>
+        <div class="footer-copyright">
+            <div class="container center-align">
+                © 2025 Burrito - Monitor SOS v1.0
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://code.jquery.com/jquery-3.2.1.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/materialize/0.100.2/js/materialize.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/2.9.4/Chart.min.js"></script>
+    <script src="Arduino.js"></script>
+</body>
+</html>

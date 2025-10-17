@@ -1,0 +1,131 @@
+/* Variables */
+:root {
+    --led-on: #FDD835;
+    --led-off: #9E9E9E;
+    --primary-color: #00bcd4;
+    --text-dark: #333333;
+}
+
+/* Estilos generales */
+body {
+    display: flex;
+    min-height: 100vh;
+    flex-direction: column;
+    font-family: 'Roboto', sans-serif;
+}
+
+main {
+    flex: 1 0 auto;
+}
+
+/* Monitor LED */
+.led-indicator {
+    margin: 20px 0;
+    transition: all 0.3s ease;
+}
+
+.led-indicator i {
+    font-size: 64px;
+    transition: all 0.3s ease;
+}
+
+.led-indicator i.on {
+    color: var(--led-on);
+    text-shadow: 0 0 15px var(--led-on);
+}
+
+.led-indicator i.off {
+    color: var(--led-off);
+}
+
+/* Patrón SOS */
+.sos-pattern {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin: 20px 0;
+}
+
+.dot, .dash {
+    height: 20px;
+    background-color: var(--led-off);
+    transition: all 0.3s ease;
+}
+
+.dot {
+    width: 20px;
+    border-radius: 50%;
+}
+
+.dash {
+    width: 60px;
+    border-radius: 10px;
+}
+
+.dot.active, .dash.active {
+    background-color: var(--led-on);
+    box-shadow: 0 0 15px var(--led-on);
+}
+
+/* Cards y contenedores */
+.dashboard-card {
+    padding: 20px;
+    margin: 15px 0;
+    border-radius: 8px;
+}
+
+.card-content {
+    padding: 24px !important;
+}
+
+.card-title {
+    font-weight: 500;
+    margin-bottom: 20px !important;
+}
+
+/* Estadísticas */
+.card-panel h5 {
+    font-size: 2rem;
+    margin: 10px 0;
+}
+
+.card-panel p {
+    margin: 5px 0;
+    opacity: 0.9;
+}
+
+/* Estado de conexión */
+#connection-status {
+    font-weight: 500;
+}
+
+#connection-status.connected {
+    color: #4CAF50;
+}
+
+#connection-status.disconnected {
+    color: #F44336;
+}
+
+/* Gráfico */
+canvas {
+    margin: 20px 0;
+}
+
+/* Responsive */
+@media only screen and (max-width: 600px) {
+    .dot {
+        width: 15px;
+        height: 15px;
+    }
+    
+    .dash {
+        width: 45px;
+        height: 15px;
+    }
+    
+    .led-indicator i {
+        font-size: 48px;
+    }
+}

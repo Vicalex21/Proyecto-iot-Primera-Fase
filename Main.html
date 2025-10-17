@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmartWalker - Andador Inteligente IoT</title>
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/materialize/0.100.2/css/materialize.min.css">
+    <link rel="stylesheet" href="Estilos.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <div class="navbar-fixed">
+        <nav class="transparent z-depth-0">
+            <div class="nav-wrapper container">
+                <a href="#" class="brand-logo left">Burrito</a>
+                <a href="#" data-activates="mobile-demo" class="button-collapse"><i class="material-icons">menu</i></a>
+                <ul class="right hide-on-med-and-down">
+                    <li><a href="#beneficios" class="waves-effect waves-light">Beneficios</a></li>
+                    <li><a href="#caracteristicas" class="waves-effect waves-light">Características</a></li>
+                    <li><a href="#tecnologia" class="waves-effect waves-light">Tecnología</a></li>
+                    <li><a href="Datos.html" class="waves-effect waves-light btn cyan">Dashboard<i class="material-icons right">dashboard</i></a></li>
+                </ul>
+            </div>
+        </nav>
+    </div>
+
+    <!-- Menú móvil -->
+    <ul class="side-nav" id="mobile-demo">
+        <li>
+            <div class="user-view">
+                <div class="background cyan darken-2"></div>
+                <span class="white-text name">Burrito</span>
+                <span class="white-text email">Andador Inteligente IoT</span>
+            </div>
+        </li>
+        <li><a href="#beneficios" class="waves-effect"><i class="material-icons">star</i>Beneficios</a></li>
+        <li><a href="#caracteristicas" class="waves-effect"><i class="material-icons">featured_play_list</i>Características</a></li>
+        <li><a href="#tecnologia" class="waves-effect"><i class="material-icons">devices</i>Tecnología</a></li>
+        <li><div class="divider"></div></li>
+        <li><a href="Datos.html" class="waves-effect"><i class="material-icons">dashboard</i>Dashboard</a></li>
+    </ul>
+
+    <!-- Hero Section -->
+    <div class="hero-container">
+        <video class="responsive-video" autoplay loop muted playsinline>
+            <source src="video/background.mp4" type="video/mp4">
+        </video>
+        <div class="hero-content">
+            <h1 class="hero-title white-text">Camina con Confianza</h1>
+            <h5 class="white-text">Tu compañero inteligente para una vida más activa y segura</h5>
+            <a href="Datos.html" class="btn-large waves-effect waves-light pulse cyan">
+                Ver Demo en Vivo<i class="material-icons right">arrow_forward</i>
+            </a>
+        </div>
+    </div>
+
+    <!-- Beneficios Section -->
+    <section id="beneficios" class="section benefit-section">
+        <div class="container">
+            <h2 class="center white-text">Para Todos los Caminos de la Vida</h2>
+            <p class="center-align white-text flow-text">Descubre cómo "Burrito" mejora la calidad de vida de miles de personas</p>
+            <div class="row">
+                <div class="col s12 m4">
+                    <div class="center promo">
+                        <i class="material-icons large">elderly</i>
+                        <h5 class="white-text">Adultos Mayores</h5>
+                        <div class="divider"></div>
+                        <ul class="white-text">
+                            <li><i class="material-icons tiny">star</i> Mayor independencia y autonomía</li>
+                            <li><i class="material-icons tiny">security</i> Prevención de caídas</li>
+                            <li><i class="material-icons tiny">support_agent</i> Asistencia 24/7</li>
+                            <li><i class="material-icons tiny">mood</i> Mejora de la confianza</li>
+                        </ul>
+                        <a class="waves-effect waves-light btn-flat white-text">
+                            <i class="material-icons left">add_circle</i>Saber más
+                        </a>
+                    </div>
+                </div>
+                <div class="col s12 m4">
+                    <div class="center promo">
+                        <i class="material-icons large">healing</i>
+                        <h5 class="white-text">Rehabilitación Activa</h5>
+                        <div class="divider"></div>
+                        <ul class="white-text">
+                            <li><i class="material-icons tiny">trending_up</i> Seguimiento de progreso</li>
+                            <li><i class="material-icons tiny">speed</i> Métricas en tiempo real</li>
+                            <li><i class="material-icons tiny">description</i> Informes detallados</li>
+                            <li><i class="material-icons tiny">event_available</i> Plan personalizado</li>
+                        </ul>
+                        <a class="waves-effect waves-light btn-flat white-text">
+                            <i class="material-icons left">add_circle</i>Ver detalles
+                        </a>
+                    </div>
+                </div>
+                <div class="col s12 m4">
+                    <div class="center promo">
+                        <i class="material-icons large">monitor_heart</i>
+                        <h5 class="white-text">Salud Preventiva</h5>
+                        <div class="divider"></div>
+                        <ul class="white-text">
+                            <li><i class="material-icons tiny">favorite</i> Monitoreo cardíaco</li>
+                            <li><i class="material-icons tiny">screen_share</i> Datos compartidos</li>
+                            <li><i class="material-icons tiny">health_and_safety</i> Alertas preventivas</li>
+                            <li><i class="material-icons tiny">dashboard</i> Dashboard médico</li>
+                        </ul>
+                        <a class="waves-effect waves-light btn-flat white-text">
+                            <i class="material-icons left">add_circle</i>Explorar más
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col s12 center-align">
+                    <h4 class="white-text">Impacto Real</h4>
+                    <div class="row stats">
+                        <div class="col s12 m4">
+                            <div class="stat-item">
+                                <h3 class="white-text">95%</h3>
+                                <p class="white-text">de usuarios reportan mayor independencia</p>
+                            </div>
+                        </div>
+                        <div class="col s12 m4">
+                            <div class="stat-item">
+                                <h3 class="white-text">-60%</h3>
+                                <p class="white-text">reducción en incidentes de caídas</p>
+                            </div>
+                        </div>
+                        <div class="col s12 m4">
+                            <div class="stat-item">
+                                <h3 class="white-text">24/7</h3>
+                                <p class="white-text">monitoreo y asistencia continua</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Características Section -->
+    <section id="caracteristicas" class="section">
+        <div class="container">
+            <h2 class="center cyan-text">Características Inteligentes</h2>
+            <p class="center-align flow-text grey-text">Descubre cómo SmartWalker revoluciona la movilidad asistida con tecnología de vanguardia</p>
+            <div class="row">
+                <!-- Sensores de Salud -->
+                <div class="col s12 m6 l4">
+                    <div class="card feature-card">
+                        <div class="card-content">
+                            <i class="material-icons feature-icon">favorite</i>
+                            <h5>Monitoreo de Salud Avanzado</h5>
+                            <p class="grey-text">Sistema integral de seguimiento para tu bienestar</p>
+                            <ul>
+                                <li>
+                                    <i class="material-icons tiny">favorite</i>
+                                    Monitor cardíaco con tecnología médica de precisión (±1% margen de error)
+                                </li>
+                                <li>
+                                    <i class="material-icons tiny">opacity</i>
+                                    Oxímetro integrado con medición continua SpO2
+                                </li>
+                                <li>
+                                    <i class="material-icons tiny">timeline</i>
+                                    Análisis predictivo de patrones de salud
+                                </li>
+                                <li>
+                                    <i class="material-icons tiny">notifications</i>
+                                    Alertas personalizables por umbrales médicos
+                                </li>
+                                <li>
+                                    <i class="material-icons tiny">history</i>
+                                    Historial médico portable y exportable
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Seguridad -->
+                <div class="col s12 m6 l4">
+                    <div class="card feature-card">
+                        <div class="card-content">
+                            <i class="material-icons feature-icon">security</i>
+                            <h5>Sistema de Seguridad Inteligente</h5>
+                            <p class="grey-text">Protección constante las 24/7</p>
+                            <ul>
+                                <li>
+                                    <i class="material-icons tiny">gps_fixed</i>
+                                    Localización GPS de alta precisión (±2m)
+                                </li>
+                                <li>
+                                    <i class="material-icons tiny">warning</i>
+                                    Sistema avanzado de detección de caídas con IA
+                                </li>
+                                <li>
+                                    <i class="material-icons tiny">pan_tool</i>
+                                    Botón SOS con confirmación táctil y vocal
+                                </li>
+                                <li>
+                                    <i class="material-icons tiny">group</i>
+                                    Red de contactos jerárquica con 5 niveles
+                                </li>
+                                <li>
+                                    <i class="material-icons tiny">local_hospital</i>
+                                    Conexión directa con servicios médicos locales
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Conectividad -->
+                <div class="col s12 m6 l4">
+                    <div class="card feature-card">
+                        <div class="card-content">
+                            <i class="material-icons feature-icon">wifi</i>
+                            <h5>Conectividad Total</h5>
+                            <p class="grey-text">Tecnología IoT de última generación</p>
+                            <ul>
+                                <li>
+                                    <i class="material-icons tiny">router</i>
+                                    Conectividad dual WiFi 6 + 5G
+                                </li>
+                                <li>
+                                    <i class="material-icons tiny">bluetooth</i>
+                                    Bluetooth 5.2 con alcance extendido (100m)
+                                </li>
+                                <li>
+                                    <i class="material-icons tiny">phone_iphone</i>
+                                    App multiplataforma con interfaz adaptativa
+                                </li>
+                                <li>
+                                    <i class="material-icons tiny">backup</i>
+                                    Respaldo automático en la nube encriptado
+                                </li>
+                                <li>
+                                    <i class="material-icons tiny">update</i>
+                                    Actualizaciones OTA con zero-downtime
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tecnología Section -->
+    <section id="tecnologia" class="section grey lighten-4">
+        <div class="container">
+            <h2 class="center cyan-text">Tecnología de Vanguardia</h2>
+            <div class="row">
+                <div class="col s12 m6">
+                    <div class="card">
+                        <div class="card-content">
+                            <span class="card-title">Componentes</span>
+                            <ul class="collection">
+                                <li class="collection-item"><i class="material-icons tiny">memory</i> ESP32 - Cerebro IoT</li>
+                                <li class="collection-item"><i class="material-icons tiny">gps_fixed</i> GPS de Alta Precisión</li>
+                                <li class="collection-item"><i class="material-icons tiny">sensors</i> Sensores Médicos</li>
+                                <li class="collection-item"><i class="material-icons tiny">screen_rotation</i> Giroscopio MPU6050</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="col s12 m6">
+                    <div class="card">
+                        <div class="card-content">
+                            <span class="card-title">Características Técnicas</span>
+                            <ul class="collection">
+                                <li class="collection-item"><i class="material-icons tiny">battery_charging_full</i> 12 horas de autonomía</li>
+                                <li class="collection-item"><i class="material-icons tiny">wifi</i> Conectividad WiFi/BT</li>
+                                <li class="collection-item"><i class="material-icons tiny">update</i> Actualizaciones OTA</li>
+                                <li class="collection-item"><i class="material-icons tiny">security</i> Encriptación de datos</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="page-footer cyan darken-2">
+        <div class="container">
+            <div class="row">
+                <div class="col s12 center-align">
+                    <h5 class="white-text">¿Listo para el futuro de la movilidad?</h5>
+                    <a href="Datos.html" class="btn-large waves-effect waves-light">
+                        Ver Demo<i class="material-icons right">play_circle</i>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-copyright">
+            <div class="container center-align">
+                © 2025 Burrito - Innovando en Movilidad Asistida
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://code.jquery.com/jquery-3.2.1.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/materialize/0.100.2/js/materialize.min.js"></script>
+    <script>
+        $(document).ready(function() {
+            // Inicialización del menú móvil
+            $('.button-collapse').sideNav({
+                menuWidth: 300,
+                edge: 'left',
+                closeOnClick: true,
+                draggable: true
+            });
+
+            // Cambiar color de navbar al hacer scroll
+            $(window).scroll(function() {
+                if ($(window).scrollTop() > 50) {
+                    $('nav').addClass('scrolled');
+                } else {
+                    $('nav').removeClass('scrolled');
+                }
+            });
+
+            // Scroll suave
+            $('a[href*="#"]').not('[href="#"]').click(function(event) {
+                if (location.pathname.replace(/^\//, '') == this.pathname.replace(/^\//, '') && 
+                    location.hostname == this.hostname) {
+                    var target = $(this.hash);
+                    target = target.length ? target : $('[name=' + this.hash.slice(1) + ']');
+                    if (target.length) {
+                        event.preventDefault();
+                        $('html, body').animate({
+                            scrollTop: target.offset().top - 64
+                        }, 1000);
+                        return false;
+                    }
+                }
+            });
+        });
+    </script>
+</body>
+</html>
